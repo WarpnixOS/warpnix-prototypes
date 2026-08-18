@@ -1,2 +1,2 @@
-# warpnix-prototypes
-The prototypes of WarpnixOS....
+## WarpnixOS prototypes
+The prototypes of WarpnixOS.... they will only work in PenguinMod
